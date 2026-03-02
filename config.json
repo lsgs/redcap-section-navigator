@@ -1,0 +1,37 @@
+{
+	"name": "Section Navigator",
+	"description": "Adds a clickable link for each section header in a data entry form.",
+	"namespace": "MCRI\\SectionNavigator",
+	"authors": [
+		{
+			"name": "Luke Stevens",
+			"email": "luke.stevens@mcri.edu.au",
+			"institution": "Murdoch Children's Research Institute"
+		}
+	],
+    "framework-version": 16,
+	"project-settings": [
+        {
+            "key": "enable-option",
+            "name": "Default enable option",
+            "required": false,
+            "type": "dropdown",
+            "choices": [
+                { "value": "default-on" , "label": "Enabled for all (default)" },
+                { "value": "default-off", "label": "Enabled for none" }
+            ]
+        },
+        {
+            "key": "except-title",
+            "name": "except ...",
+            "type": "descriptive"
+        },
+        {
+            "key": "except-forms",
+            "name": "Form name",
+            "required": false,
+            "type": "instrument-list",
+            "repeating": true
+        }
+    ]
+}
